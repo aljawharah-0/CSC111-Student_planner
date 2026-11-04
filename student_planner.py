@@ -27,7 +27,7 @@ def add_task(tasks, next_task_id):
             break
     while True:
         course = input("Course name: ") .strip()
-        if course == "":
+        if course != "":
             print("error message ")
             break
 
