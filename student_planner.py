@@ -20,6 +20,14 @@ def display_menu():
   print("-" * 40 ) 
 
 def add_task(tasks, next_task_id):
+    while True:
+        title = input("Task title: ") .strip()
+        if title == "":
+            break
+    while True:
+        course = input("Course name: ") .strip()
+        if course == "":
+            break
 
 def find_task_by_id(tasks, task_id):
 
