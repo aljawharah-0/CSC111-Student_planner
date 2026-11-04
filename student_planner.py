@@ -23,11 +23,15 @@ def add_task(tasks, next_task_id):
     while True:
         title = input("Task title: ") .strip()
         if title == "":
+            print("error message ")
             break
     while True:
         course = input("Course name: ") .strip()
         if course == "":
+            print("error message ")
             break
+
+
 
 def find_task_by_id(tasks, task_id):
 
