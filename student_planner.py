@@ -51,7 +51,7 @@ def main():
            case "1":
 
            case "2":
-                edit_task(tasks)
+                edit_task(tasks) 
            case "3":
 
            case "4":
