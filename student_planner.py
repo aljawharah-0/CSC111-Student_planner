@@ -22,7 +22,7 @@ def display_menu():
 def add_task(tasks, next_task_id):
     while True:
         title = input("Task title: ") .strip()
-        if title == "":
+        if title != "":
             print("error message ")
             break
     while True:
