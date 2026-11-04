@@ -22,14 +22,30 @@ def display_menu():
 def add_task(tasks, next_task_id):
     while True:
         title = input("Task title: ") .strip()
-        if title != "":
-            print("error message ")
-            break
+        if title == "":
+           print("error message ") 
+        else:
+           break
+        
     while True:
         course = input("Course name: ") .strip()
-        if course != "":
+        if course == "":
             print("error message ")
+        else:
             break
+       while True:
+            due_date = input("Due date (DD/MM/YYYY): ").strip()
+            valid = len (due_date) == 10 and due_date[2] == "/" and due_date [5]== "/"
+            if valid :
+                for date in due_date [:2] + due_date [3:5] + due_date [6:] 
+                    if date not in "0123456789" :
+                       valid = False
+           if valid :
+                break
+           print("error message")
+                      
+                        
+
 
 
 
@@ -38,7 +54,7 @@ def find_task_by_id(tasks, task_id):
 def display_task(task):
 
 def edit_task(tasks):
-
+   
 def delete_task(tasks): 
 
 def list_all_tasks(tasks):
@@ -61,6 +77,7 @@ def main():
        choice = input("Enter your choice: ").strip()
        match choice:
            case "1":
+             add_task(tasks , next_task_id)
 
            case "2":
                 edit_task(tasks) 
