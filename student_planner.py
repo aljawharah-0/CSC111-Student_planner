@@ -19,7 +19,7 @@ def display_menu():
   print("10. Exit ")
   print("-" * 40 )
 
-def add_task((tasks, next_task_id):
+def add_task(tasks, next_task_id):
 
 def find_task_by_id(tasks, task_id):
 
@@ -41,26 +41,27 @@ def show_summary(tasks):
 
 def main():
    tasks= []
+   next_task_id = 1
    choice = 0
 
-   while choice != 10 :
+   while choice != "10" :
        display_menu()
-       choice = int(input("Enter your choice: "))
+       choice = input("Enter your choice: ").strip()
        match choice:
-           case 1:
+           case "1":
 
-           case 2:
+           case "2":
                 edit_task()
-           case 3:
+           case "3":
 
-           case 4:
-           case 5:
-           case 6:
-           case 7:
-           case 8:
-           case 9:
+           case "4":
+           case "5":
+           case "6":
+           case "7":
+           case "8":
+           case "9":
                show_summary()
-           case 10 :
+           case "10" :
               print("Good Luck")
            case _:
                print("invalid choice")
