@@ -5,7 +5,7 @@
 # 2. سارة محمد العريفي - 447202227 - 78687
 # ______________________________
 def display_menu():
-  print("STUDENT PLANNEdR")
+  print("STUDENT PLANNER")
   print("-" * 40 )
   print("1. Add a task " )
   print ("2. Edit a task " )
