@@ -7,7 +7,7 @@
 def display_menu():
   print("STUDENT PLANNER")
   print("-" * 40 )
-  prunt("1. Add a task " ) 
+  print("1. Add a task " )
   print ("2. Edit a task " )
   print ("3. Delete a task " )
   print ("4. Find a task by ID " ) 
