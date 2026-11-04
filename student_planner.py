@@ -27,7 +27,7 @@ def display_task(task):
 
 def edit_task(tasks):
 
-def delete_task(tasks):
+def delete_task(tasks): 
 
 def list_all_tasks(tasks):
 
