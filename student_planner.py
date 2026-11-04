@@ -17,7 +17,7 @@ def display_menu():
   print ("8. Mark a task as completed " )
   print("9. View task summary ")
   print("10. Exit ")
-  print("-" * 40 )
+  print("-" * 40 ) 
 
 def add_task(tasks, next_task_id):
 
